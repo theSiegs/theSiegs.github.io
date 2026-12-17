@@ -11,6 +11,14 @@
     Keep the link tag within the first 10 kB of the file; Home Assistant reads no further.
   -->
   <link rel="redirect_uri" href="com.thesiegs.glint://auth-callback">
+  <!-- Debug and nightly builds have their own callbacks (HaOAuthClient.redirectUri). -->
+  <link rel="redirect_uri" href="com.thesiegs.glint.debug://auth-callback">
+  <link rel="redirect_uri" href="com.thesiegs.glint.nightly://auth-callback">
+  <!-- Glint Panel (glint-panel), release and debug; then its earlier name, Glint wall. -->
+  <link rel="redirect_uri" href="com.thesiegs.glint.panel://auth-callback">
+  <link rel="redirect_uri" href="com.thesiegs.glint.panel.debug://auth-callback">
+  <link rel="redirect_uri" href="com.thesiegs.glint.wall://auth-callback">
+  <link rel="redirect_uri" href="com.thesiegs.glint.wall.debug://auth-callback">
   <style>
     :root { color-scheme: light dark; }
     body { font: 16px/1.5 system-ui, sans-serif; max-width: 36rem; margin: 3rem auto; padding: 0 16px; }
